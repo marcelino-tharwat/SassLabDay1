@@ -1,0 +1,21 @@
+.main {
+  &-title {
+    color: $primary-color;
+  }
+
+  &-subtitle {
+    color: $secondary-color;
+  }
+
+  &-btn {
+    background-color: $primary-color;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+      background-color: darken($primary-color, 10%);
+    }
+  }
+}
